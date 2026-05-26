@@ -2,7 +2,7 @@
   "@context": "https://schema.padi-bureau.org/v1/",
   "@type": "ValidatorNode",
   "node_id": "Nairobi-01",
-  "status": "RUNNING",
+  "status": "TESTING",
   "security_layer": "SECURED & ACTIVE",
   "protocol": {
     "@type": "DeterministicValidation",
